@@ -5,7 +5,7 @@ This project mimics the firing sequence of a 4-cylinder diesel engine with **tim
 
 ---
 
-## 🔥 Features
+##  Features
 
 *  Realistic **diesel engine sound simulation**
 *  4-cylinder firing order: **1-3-4-2**
@@ -18,7 +18,7 @@ This project mimics the firing sequence of a 4-cylinder diesel engine with **tim
 
 ---
 
-## 🧰 Hardware Required
+##  Hardware Required
 
 * ESP8266 (NodeMCU / Wemos D1 Mini)
 * 4-Channel Relay Module (Active LOW)
