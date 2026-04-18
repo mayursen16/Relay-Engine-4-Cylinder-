@@ -144,6 +144,6 @@ This project is open-source and free to use for learning and development.
 
 ## 🙌 Author
 
-Developed by **Mayur Sen
+Developed by **Mayur Sen**
 
 ---
